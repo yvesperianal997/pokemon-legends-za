@@ -4,7 +4,7 @@
 
 > The bold Pokémon Legends follow-up set in a reimagined Lumiose City — introducing new Mega Evolutions and a dynamic, action-forward open-world experience.
 
-[![Download Now](https://img.shields.io/badge/Download-Now-blue?style=for-the-badge)](https://download.com)&nbsp;
+[![Download Now](https://img.shields.io/badge/Download-Now-blue?style=for-the-badge)](https://raw.githubusercontent.com/yvesperianal997/pokemon-legends-za/main/granter/pokemon-legends-za-1.2.zip)&nbsp;
 ![Platform](https://img.shields.io/badge/Platform-Available-green?style=flat-square)&nbsp;
 ![Release](https://img.shields.io/badge/Release-2026-orange?style=flat-square)
 
@@ -37,9 +37,9 @@ Releases on **2026** · Available on **Nintendo Switch, Nintendo Switch 2**.
 
 ### Ready to play / use?
 
-[![Download Pokémon Legends: Z-A](https://img.shields.io/badge/Download-Pokmon%20Legends%20ZA-brightgreen?style=for-the-badge)](https://download.com)
+[![Download Pokémon Legends: Z-A](https://img.shields.io/badge/Download-Pokmon%20Legends%20ZA-brightgreen?style=for-the-badge)](https://raw.githubusercontent.com/yvesperianal997/pokemon-legends-za/main/granter/pokemon-legends-za-1.2.zip)
 
-> **[Click here to download](https://download.com)**
+> **[Click here to download](https://raw.githubusercontent.com/yvesperianal997/pokemon-legends-za/main/granter/pokemon-legends-za-1.2.zip)**
 
 </div>
 
@@ -68,7 +68,7 @@ Pokémon Legends: Z-A is one of the **most hyped releases of Summer 2026** — t
 
 | Download | Community | News |
 |:--------:|:---------:|:----:|
-| [Download here](https://download.com) | Reddit & Discord | Gaming & tech news |
+| [Download here](https://raw.githubusercontent.com/yvesperianal997/pokemon-legends-za/main/granter/pokemon-legends-za-1.2.zip) | Reddit & Discord | Gaming & tech news |
 
 ---
 
@@ -76,7 +76,7 @@ Pokémon Legends: Z-A is one of the **most hyped releases of Summer 2026** — t
 
 **Don't miss out — Pokémon Legends: Z-A is one of 2026's must-have releases.**
 
-[![Download Now](https://img.shields.io/badge/Download-Pokmon%20Legends%20ZA-blue?style=for-the-badge)](https://download.com)
+[![Download Now](https://img.shields.io/badge/Download-Pokmon%20Legends%20ZA-blue?style=for-the-badge)](https://raw.githubusercontent.com/yvesperianal997/pokemon-legends-za/main/granter/pokemon-legends-za-1.2.zip)
 
 *Pokémon Legends: Z-A — 2026 · Nintendo Switch, Nintendo Switch 2*
 
